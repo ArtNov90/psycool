@@ -143,6 +143,7 @@ export default function EnglishTherapy() {
           "English speaking counsellor France",
         ]}
         path="/english-therapy"
+        locale="en_GB"
       />
       <header className="englishTherapyHero">
         <svg className="englishTherapyLeaf" viewBox="0 0 120 200" aria-hidden="true">
