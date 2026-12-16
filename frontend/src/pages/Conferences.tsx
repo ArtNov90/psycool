@@ -5,12 +5,12 @@ import "./Conferences.css";
 import Seo from "../components/Seo";
 import { useScrollReveal } from "../hooks/useScrollReveal";
 import paperImage from "../../photos/papier.jpeg";
-import workshopImage from "../../photos/yumu-wIG0Hhre7Ms-unsplash.jpg";
-import masterclassImage from "../../photos/chemin.png";
+import workshopImage from "../../photos/yumu-hero.webp";
+import masterclassImage from "../../photos/chemin.webp";
 import cafePsyImage from "../../photos/psy-612x612.jpg";
 import freudImage from "../../photos/freud-1920w.webp";
-import abstractImage from "../../photos/canva1.png";
-import writingImage from "../../photos/ecriture.png";
+import abstractImage from "../../photos/canva1.webp";
+import writingImage from "../../photos/ecriture.webp";
 
 type EventItem = {
   id: string;

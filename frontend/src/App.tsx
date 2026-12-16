@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route,  Navigate } from "react-router-dom";
+import { Routes, Route, Navigate } from "react-router-dom";
 import Header from "./components/Header.tsx";
 import Footer from "./components/Footer.tsx";
 
@@ -16,37 +16,36 @@ import RequireAuth from "./pages/RequireAuth.tsx";
 
 import "./App.css";
 
+// Le routeur est fourni par main.tsx (navigateur) ou entry-server.tsx (pré-rendu au build)
 export default function App() {
   return (
-    <BrowserRouter>
-      <div className="page">
-        <Header />
-        <main className="main">
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/consultations" element={<Consultations />} />
-            <Route path="/consultations/:slug" element={<ConsultationDetail />} />
-            <Route path="/teleconsultation" element={<Teleconsultation />} />
-            <Route path="/conferences" element={<Conferences />} />
-            <Route path="/english-therapy" element={<EnglishTherapy />} />
-            <Route path="/contact" element={<Contact />} />
+    <div className="page">
+      <Header />
+      <main className="main">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/consultations" element={<Consultations />} />
+          <Route path="/consultations/:slug" element={<ConsultationDetail />} />
+          <Route path="/teleconsultation" element={<Teleconsultation />} />
+          <Route path="/conferences" element={<Conferences />} />
+          <Route path="/english-therapy" element={<EnglishTherapy />} />
+          <Route path="/contact" element={<Contact />} />
 
-             {/* Admin */}
-            <Route path="/admin/login" element={<AdminLogin />} />
-            <Route
-              path="/admin"
-              element={
-                <RequireAuth>
-                  <AdminEvents />
-                </RequireAuth>
-              }
-            />
+           {/* Admin */}
+          <Route path="/admin/login" element={<AdminLogin />} />
+          <Route
+            path="/admin"
+            element={
+              <RequireAuth>
+                <AdminEvents />
+              </RequireAuth>
+            }
+          />
 
-            <Route path="*" element={<Navigate to="/" replace />} />
-          </Routes>
-        </main>
-        <Footer />
-      </div>
-    </BrowserRouter>
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </main>
+      <Footer />
+    </div>
   );
 }

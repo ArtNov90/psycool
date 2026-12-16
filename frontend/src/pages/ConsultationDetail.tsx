@@ -3,10 +3,10 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import { consultationStyles } from "./consultationStyles";
 import Seo from "../components/Seo";
 import "./ConsultationDetail.css";
-import therapyImage from "../../photos/canva1.png";
+import therapyImage from "../../photos/canva1.webp";
 import coupleTherapyImage from "../../photos/psicoterapia-psicopsycouple.jpg";
-import homeHeroImage from "../../photos/yumu-wIG0Hhre7Ms-unsplash.jpg";
-import parcoursImage from "../../photos/chemin.png";
+import homeHeroImage from "../../photos/yumu-hero.webp";
+import parcoursImage from "../../photos/chemin.webp";
 import { useScrollReveal } from "../hooks/useScrollReveal";
 
 type FaqItem = {

@@ -3,9 +3,9 @@ import { useEffect, useState } from "react";
 import "./Home.css";
 import Seo from "../components/Seo";
 import { useScrollReveal } from "../hooks/useScrollReveal";
-import homeHeroImage from "../../photos/yumu-wIG0Hhre7Ms-unsplash.jpg";
-import accompagnementImage from "../../photos/canva1.png";
-import parcoursImage from "../../photos/chemin.png";
+import homeHeroImage from "../../photos/yumu-hero.webp";
+import accompagnementImage from "../../photos/canva1.webp";
+import parcoursImage from "../../photos/chemin.webp";
 import chantalPhoto from "../../photos/chantal-portrait.jpeg";
 
 const iconProps = {
